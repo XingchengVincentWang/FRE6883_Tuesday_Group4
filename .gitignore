@@ -15,3 +15,6 @@ TestBootstrap
 # Editor and operating system files
 .DS_Store
 .vscode/
+dist/
+__pycache__/
+*.pyc

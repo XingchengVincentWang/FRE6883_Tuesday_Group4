@@ -10,7 +10,7 @@ PART3 = $(wildcard src/part3/*.cpp)
 PART4 = $(wildcard src/part4/*.cpp)
 HEADERS = $(wildcard src/part1/*.h src/part2/*.h src/part3/*.h src/part4/*.h)
 
-.PHONY: all setup clean
+.PHONY: all setup clean TestMenuSmoke submission-check submission
 all: FinalProject
 
 FinalProject: $(PART1) $(PART2) $(PART3) $(PART4) $(HEADERS) Makefile
@@ -27,6 +27,15 @@ TestCalculations: tests/part3/test_calculations.cpp $(PART3) $(HEADERS) Makefile
 
 TestBootstrap: tests/part3/test_bootstrap.cpp $(PART3) $(HEADERS) Makefile
 	$(CXX) $(CPPFLAGS) $(CXXFLAGS) tests/part3/test_bootstrap.cpp $(PART3) -o $@
+
+TestMenuSmoke: FinalProject tests/part4/test_menu_smoke.sh
+	bash tests/part4/test_menu_smoke.sh
+
+submission-check:
+	python3 tools/package_submission.py --check
+
+submission:
+	python3 tools/package_submission.py
 
 setup:
 	bash setup_onnxruntime.sh third_party/onnxruntime

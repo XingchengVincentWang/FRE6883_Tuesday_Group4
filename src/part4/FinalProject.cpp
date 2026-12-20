@@ -1,4 +1,4 @@
-// FRE-GY 6883, Group 1. Part 4 integrates the earnings, pricing and statistics modules.
+// FRE-GY 6883, Group 4. Part 4 integrates the earnings, pricing and statistics modules.
 // AI assistance: Codex helped with integration and testing. The course ONNX model
 // is used only for unknown release times. Known labels are checked separately.
 #include "Bootstrap.h"
