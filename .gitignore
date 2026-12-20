@@ -1,0 +1,17 @@
+# Local credentials and temporary test credentials
+api_token.txt
+test_token.txt
+.env
+.env.*
+
+# Build products
+*.o
+FinalProject
+TestMarket
+Part1Demo
+TestCalculations
+TestBootstrap
+
+# Editor and operating system files
+.DS_Store
+.vscode/
